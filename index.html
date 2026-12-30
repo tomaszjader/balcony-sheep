@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BalconySheep — Owieczki na balkonie</title>
+  <meta name="description" content="Beza i Kropka liczą chmury na dwunastym piętrze. Przewiń film, posłuchaj beczenia i policz skoki owieczek przez płotek.">
+  <meta name="theme-color" content="#fffdf7">
+  <link rel="canonical" href="https://tomaszjader.github.io/balcony-sheep/">
+  <link rel="alternate" hreflang="pl" href="https://tomaszjader.github.io/balcony-sheep/">
+  <link rel="alternate" hreflang="en" href="https://tomaszjader.github.io/balcony-sheep/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tomaszjader.github.io/balcony-sheep/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://tomaszjader.github.io/balcony-sheep/">
+  <meta property="og:url" content="https://tomaszjader.github.io/balcony-sheep/">
+  <meta property="og:title" content="BalconySheep — Owieczki na balkonie">
+  <meta property="og:description" content="Dwie owieczki, jeden płotek i chmura, która nie czeka na swoją kolej.">
+  <meta property="og:image" content="https://tomaszjader.github.io/balcony-sheep/assets/balkon.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="sheep.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=1">
+  <script defer src="app.js?v=1"></script>
+</head>
+<body id="start">
+<a class="skip" href="#owieczki">Przejdź do treści</a>
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="sound" viewBox="0 0 24 24"><path d="M3 10v4m4-8v12m5-15v18m5-15v12m4-8v4"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><path d="M2 17h20M6 21h12M6 17a6 6 0 0 1 12 0M12 3v4M3 7l3 3m15-3-3 3M1 13l2 1m20-1-2 1"/></symbol>
+</svg>
+<header>
+  <div class="bar">
+    <a class="brand" href="#start"><img src="sheep.svg" width="48" height="42" alt="">Balcony<span>Sheep</span></a>
+    <nav id="nav" aria-label="Menu główne">
+      <a href="#owieczki">Poznaj duet</a>
+      <a href="#kalkulator">Licz owieczki</a>
+      <a href="#pytania">Pytania</a>
+      <a class="mobile-contact" href="#kontakt">Kontakt</a>
+    </nav>
+    <a href="#kontakt" class="pill top">Kontakt <svg class="up"><use href="#arrow"/></svg></a>
+    <details class="language">
+      <summary aria-label="Wybierz język"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>PL<i></i></summary>
+      <div>
+        <a href="./" lang="pl" hreflang="pl" aria-current="page">Polski</a>
+        <a href="./en/" lang="en" hreflang="en">English</a>
+        <a href="./zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      </div>
+    </details>
+    <button class="toggle" hidden aria-controls="nav" aria-expanded="false" aria-label="Menu"><i></i><i></i></button>
+  </div>
+</header>
+<main>
+  <section class="reel" aria-label="Beza i Kropka na balkonie">
+    <div class="stage">
+      <div class="scene">
+        <img src="assets/balkon.jpg" alt="Dwie owieczki z jasną wełną stoją przy lawendzie na balkonie. Beza ma biały pyszczek, a Kropka czarny." fetchpriority="high" width="1920" height="1084">
+        <video playsinline preload="none" muted aria-hidden="true"></video>
+      </div>
+      <div class="intro">
+        <div class="kicker"><svg><use href="#sun"/></svg> Poranek na dwunastym piętrze</div>
+        <h1>Owieczki<br><em>na balkonie.</em></h1>
+        <p>Beza liczy chmury.<br>Kropka sprawdza, czy mają uszy.</p>
+        <div class="actions">
+          <a class="pill" href="#owieczki">Poznaj duet <svg class="down"><use href="#arrow"/></svg></a>
+          <button id="listen" hidden><span><svg><use href="#sound"/></svg></span><b>Posłuchaj</b></button>
+        </div>
+        <span id="sound-status" role="status"></span>
+      </div>
+      <div class="strip" hidden>
+        <a href="#owieczki" class="scroll"><svg class="down"><use href="#arrow"/></svg>Przewiń, żeby ożywić scenę</a>
+        <div class="meter" aria-hidden="true"><span id="time">0:00</span><i></i>0:05</div>
+      </div>
+    </div>
+  </section>
+  <section id="owieczki" class="wrap duo">
+    <figure>
+      <img src="assets/duet.jpg" alt="Biała Beza i czarnopyska Kropka stykają się nosami nad dachami miasta." width="800" height="1060" loading="lazy">
+      <figcaption>Beza i Kropka</figcaption>
+    </figure>
+    <div>
+      <div class="kicker">Z życia osiedla</div>
+      <h2>Kto tu kogo<br><em>liczy?</em></h2>
+      <p>Na dwunastym piętrze chmury przepływają tuż nad doniczką z lawendą. Beza doliczyła się dziś siedmiu. Kropka tylko sześciu, bo jedna miała uszy.</p>
+      <p>„To twoje odbicie w szybie” – powiedziała Beza. Odbicie ziewnęło. Kropka też. Od tej pory przed drzemką liczą się nawzajem.</p>
+      <a class="link" href="#kalkulator">Policz skoki <svg class="down"><use href="#arrow"/></svg></a>
+    </div>
+  </section>
+  <section id="kalkulator" class="counting">
+    <div class="wrap">
+      <div class="kicker">Licznik owieczek i minutnik</div>
+      <h2>Raz Beza, <em>raz Kropka.</em></h2>
+      <p>Wybierz liczbę skoków, tempo i liczbę rund. Po starcie Beza i Kropka będą na zmianę przeskakiwać przez płotek.</p>
+      <form class="calc">
+        <div class="controls">
+          <label for="count">Skoki w rundzie <output for="count">10</output></label>
+          <input type="range" id="count" min="1" max="30" value="10">
+          <label for="seconds">Czas jednego skoku <output for="seconds">3 s</output></label>
+          <input type="range" id="seconds" min="1" max="8" value="3">
+          <label for="rounds">Liczba rund <output for="rounds">2</output></label>
+          <input type="range" id="rounds" min="1" max="10" value="2">
+          <small>Zmiana ustawień zeruje licznik i minutnik.</small>
+          <button type="reset">Przywróć ustawienia</button>
+        </div>
+        <div class="result" aria-live="polite" aria-atomic="true">
+          <h3>Łączny czas</h3>
+          <strong id="total">1 min</strong>
+          <div class="split">Skoki łącznie <b id="jumps">20</b></div>
+          <div class="split">Czas jednej rundy <b id="lap">30 s</b></div>
+        </div>
+        <div class="field" hidden>
+          <div class="score"><span>Runda <b id="round">1 / 2</b> </span><span>Skoki <b id="score">0 / 20</b></span></div>
+          <svg class="meadow" viewBox="0 0 360 94" aria-hidden="true">
+            <path d="M0 83Q55 67 145 80T360 75V94H0Z" fill="#dbe9c1"/>
+            <g stroke="#86a471" stroke-width="2" fill="none" stroke-linecap="round"><path d="M44 83l-4-7m5 7 3-10m261 9 2-9m0 8 6-5M91 85l2-6m1 6 5-4"/></g>
+            <g stroke="#865135" stroke-width="1.2" fill="#e1ae76" stroke-linejoin="round"><path d="M155 66h50v6h-50zM155 77h50v5h-50z"/><path d="M160 85V61l4-4 4 4v24Zm32 0V61l4-4 4 4v24Z"/></g>
+            <ellipse id="shadow" cy="84" cx="70" rx="20" ry="3" fill="#41543b" opacity=".22"/>
+            <g id="runner" transform="translate(70 84)">
+              <g stroke="#332d47" stroke-width="3.5" stroke-linecap="round">
+                <path id="rear" d="M-13-15v12m7-12v12"/><path id="front" d="M6-15v12m7-12v12"/>
+              </g>
+              <g stroke="#332d47" stroke-width="1.6" stroke-linejoin="round">
+                <circle cx="-19" cy="-19" r="4" fill="white"/>
+                <path fill="#fffdf7" d="M-17-23q-1-8 7-8 4-8 12-3 9-4 12 4 10 2 6 11 2 8-7 9-4 6-11 2-6 5-11 0-9 2-9-6-5-5 1-9Z"/>
+                <g id="face" fill="#ffe4cf"><path d="M12-28q8-11 15 0l3 7q-1 7-10 5-8-3-8-12Z"/><path d="M15-29q-11-3-9 4 2 4 9-1Z"/></g>
+                <path fill="#fffdf7" d="M12-30q-3-5 3-6 4-6 8 0 6 0 4 6-3 3-6 0-4 4-9 0Z"/>
+              </g>
+              <circle id="eye" cx="23" cy="-25" r="1.8" fill="#332d47"/><circle cx="29" cy="-21" r="1.6" fill="#d88386"/>
+            </g>
+          </svg>
+        </div>
+        <div class="timer" hidden>
+          <div class="clock"><span>Pozostały czas</span><b role="timer" id="clock">01:00</b></div>
+          <div class="track"><progress value="0" max="1" aria-label="Postęp liczenia owieczek"></progress><span id="notice" role="status"></span></div>
+          <button type="button" class="pill" id="play">Zacznij liczyć</button>
+          <button type="button" id="restart">Od nowa</button>
+        </div>
+      </form>
+    </div>
+  </section>
+  <section class="wrap duo faq" id="pytania">
+    <div>
+      <div class="kicker">Pytania sąsiadów</div>
+      <h2>A ta siódma <em>chmura?</em></h2>
+      <details open><summary>Jak odróżnić Bezę od Kropki?</summary>
+        <p>Po lewej jest Beza z różowym noskiem. Po prawej stoi Kropka z czarnym pyszczkiem. Jeśli widzisz trzecią owieczkę, zerknij, czy przypadkiem nie płynie z wiatrem.</p></details>
+      <details><summary>Czy te owieczki naprawdę mieszkają na balkonie?</summary>
+        <p>Beza i Kropka to bohaterki wymyślonej historii. Obrazy, film i dźwięk powstały w Higgsfieldzie. Żadna owieczka nie musiała jechać windą na dwunaste piętro.</p></details>
+      <details><summary>Jak posłuchać owieczek?</summary>
+        <p>Wybierz „Posłuchaj” na górze strony. Film zagra z dźwiękiem. Przy przewijaniu w górę i w dół obraz przesuwa się bez dźwięku. W trybie ograniczonego ruchu film włączasz samodzielnie.</p></details>
+      <details><summary>Kiedy licznik dodaje skok?</summary>
+        <p>Każde lądowanie to jeden skok. Możesz wstrzymać liczenie i wznowić je w tym samym momencie. Przy ograniczonych animacjach licznik działa bez ruchu owieczek. Na koniec pojawi się napis, bez alarmu.</p></details>
+    </div>
+    <figure><img src="assets/plotek.jpg" alt="Dwie filcowe owieczki i mały drewniany płotek na balkonowym stole obok lawendy." width="720" height="954" loading="lazy"></figure>
+  </section>
+  <section id="kontakt">
+    <div class="wrap duo">
+      <div><div class="kicker">Kontakt</div>
+        <h2>List na<br><em>dwunaste piętro.</em></h2>
+        <p>Co przypomina Ci dzisiejsza chmura? Napisz do autora strony. Kropka twierdzi, że widziała już jamnika i pół kalafiora.</p>
+        <a class="link" href="mailto:tomasz.jader@gmail.com">tomasz.jader@gmail.com <svg class="up"><use href="#arrow"/></svg></a>
+      </div>
+      <form id="letter" hidden>
+        <label for="name">Imię</label><input id="name" autocomplete="given-name" required maxlength="60" placeholder="Jak masz na imię?">
+        <label for="message">Wiadomość</label><textarea id="message" rows="4" required maxlength="1000" placeholder="Droga Bezo, droga Kropko…"></textarea>
+        <div class="actions"><button type="submit" class="pill">Otwórz pocztę <svg class="up"><use href="#arrow"/></svg></button>
+        <button id="copy" type="button">Kopiuj treść</button></div>
+        <small role="status">Wiadomość wyślesz samodzielnie w swojej aplikacji pocztowej.</small>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <a class="brand" href="#start"><img src="sheep.svg" alt="" width="44" height="40">Balcony<span>Sheep</span></a>
+  <a href="#start">Na górę ↑</a>
+  <div class="balconies" role="navigation" aria-labelledby="balconies-title">
+    <strong class="balconies-title" id="balconies-title">Pozostałe balkony</strong>
+    <div class="balconies-list">
+      <a href="https://tomaszjader.github.io/balcony-farm/" hreflang="pl">BalconyFarm <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-cow/" hreflang="pl">BalconyCow <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-pig/" hreflang="pl">BalconyPig <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-cat/" hreflang="pl">BalconyCat <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-capybara/" hreflang="pl">BalconyCapybara <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-rat/" hreflang="pl">BalconyRat <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-dog/" hreflang="pl">BalconyDog <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-alpaca/" hreflang="pl">BalconyAlpaca <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-beaver/" hreflang="pl">BalconyBeaver <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-panda/" hreflang="pl">BalconyPanda <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
+
+
+
+

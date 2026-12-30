@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BalconySheep — 阳台上的小羊</title>
+  <meta name="description" content="蛋白糖和小点在十二楼数云朵。滚动页面看短片，听听小羊的叫声，再数数它们跳过小栅栏的次数。">
+  <meta name="theme-color" content="#fffdf7">
+  <link rel="canonical" href="https://tomaszjader.github.io/balcony-sheep/zh/">
+  <link rel="alternate" hreflang="pl" href="https://tomaszjader.github.io/balcony-sheep/">
+  <link rel="alternate" hreflang="en" href="https://tomaszjader.github.io/balcony-sheep/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tomaszjader.github.io/balcony-sheep/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://tomaszjader.github.io/balcony-sheep/">
+  <meta property="og:url" content="https://tomaszjader.github.io/balcony-sheep/zh/">
+  <meta property="og:title" content="BalconySheep — 阳台上的小羊">
+  <meta property="og:description" content="两只小羊，一道小栅栏，还有一朵不肯排队的云。">
+  <meta property="og:image" content="https://tomaszjader.github.io/balcony-sheep/assets/balkon.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../sheep.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css?v=1">
+  <script defer src="../app.js?v=1"></script>
+</head>
+<body id="start">
+<a class="skip" href="#owieczki">跳到正文</a>
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="sound" viewBox="0 0 24 24"><path d="M3 10v4m4-8v12m5-15v18m5-15v12m4-8v4"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><path d="M2 17h20M6 21h12M6 17a6 6 0 0 1 12 0M12 3v4M3 7l3 3m15-3-3 3M1 13l2 1m20-1-2 1"/></symbol>
+</svg>
+<header>
+  <div class="bar">
+    <a class="brand" href="#start"><img src="../sheep.svg" width="48" height="42" alt="">Balcony<span>Sheep</span></a>
+    <nav id="nav" aria-label="主菜单">
+      <a href="#owieczki">认识它们</a>
+      <a href="#kalkulator">数羊</a>
+      <a href="#pytania">常见问题</a>
+      <a class="mobile-contact" href="#kontakt">联系我们</a>
+    </nav>
+    <a href="#kontakt" class="pill top">联系我们 <svg class="up"><use href="#arrow"/></svg></a>
+    <details class="language">
+      <summary aria-label="选择语言"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>中文<i></i></summary>
+      <div>
+        <a href="../" lang="pl" hreflang="pl">Polski</a>
+        <a href="../en/" lang="en" hreflang="en">English</a>
+        <a href="../zh/" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">简体中文</a>
+      </div>
+    </details>
+    <button class="toggle" hidden aria-controls="nav" aria-expanded="false" aria-label="菜单"><i></i><i></i></button>
+  </div>
+</header>
+<main>
+  <section class="reel" aria-label="阳台上的蛋白糖和小点">
+    <div class="stage">
+      <div class="scene">
+        <img src="../assets/balkon.jpg" alt="两只毛茸茸的小羊站在阳台的薰衣草旁。蛋白糖的脸是白色的，小点的脸是黑色的。" fetchpriority="high" width="1920" height="1084">
+        <video playsinline preload="none" muted aria-hidden="true"></video>
+      </div>
+      <div class="intro">
+        <div class="kicker"><svg><use href="#sun"/></svg> 十二楼的早晨</div>
+        <h1>阳台上的<br><em>小羊。</em></h1>
+        <p>蛋白糖在数云朵。<br>小点在看它们有没有耳朵。</p>
+        <div class="actions">
+          <a class="pill" href="#owieczki">认识它们 <svg class="down"><use href="#arrow"/></svg></a>
+          <button id="listen" hidden><span><svg><use href="#sound"/></svg></span><b>听一听</b></button>
+        </div>
+        <span id="sound-status" role="status"></span>
+      </div>
+      <div class="strip" hidden>
+        <a href="#owieczki" class="scroll"><svg class="down"><use href="#arrow"/></svg>滚动页面，让画面动起来</a>
+        <div class="meter" aria-hidden="true"><span id="time">0:00</span><i></i>0:05</div>
+      </div>
+    </div>
+  </section>
+  <section id="owieczki" class="wrap duo">
+    <figure>
+      <img src="../assets/duet.jpg" alt="白脸的蛋白糖和黑脸的小点在屋顶上方碰了碰鼻尖。" width="800" height="1060" loading="lazy">
+      <figcaption>蛋白糖和小点</figcaption>
+    </figure>
+    <div>
+      <div class="kicker">小区趣事</div>
+      <h2>到底是谁<br><em>在数谁？</em></h2>
+      <p>十二楼的云刚好从薰衣草花盆上方飘过。今天早上，蛋白糖数到了七朵，小点却只数到了六朵，因为有一朵长着耳朵。</p>
+      <p>“那是你在窗户上的倒影呀。”蛋白糖说。倒影打了个哈欠，小点也打了一个。从那以后，每次午睡前，它俩就互相数起了羊。</p>
+      <a class="link" href="#kalkulator">数数跳了几次 <svg class="down"><use href="#arrow"/></svg></a>
+    </div>
+  </section>
+  <section id="kalkulator" class="counting">
+    <div class="wrap">
+      <div class="kicker">数羊计时器</div>
+      <h2>蛋白糖先跳，<em>小点接着跳。</em></h2>
+      <p>设定每轮跳跃次数、每次用时和轮数。点击开始，看蛋白糖和小点轮流跳过小栅栏。</p>
+      <form class="calc">
+        <div class="controls">
+          <label for="count">每轮跳几次 <output for="count">10</output></label>
+          <input type="range" id="count" min="1" max="30" value="10">
+          <label for="seconds">每次用时 <output for="seconds">3 秒</output></label>
+          <input type="range" id="seconds" min="1" max="8" value="3">
+          <label for="rounds">轮数 <output for="rounds">2</output></label>
+          <input type="range" id="rounds" min="1" max="10" value="2">
+          <small>更改设置会重置计数和计时器。</small>
+          <button type="reset">恢复默认值</button>
+        </div>
+        <div class="result" aria-live="polite" aria-atomic="true">
+          <h3>总用时</h3>
+          <strong id="total">1 分钟</strong>
+          <div class="split">跳跃总次数 <b id="jumps">20</b></div>
+          <div class="split">每轮用时 <b id="lap">30 秒</b></div>
+        </div>
+        <div class="field" hidden>
+          <div class="score"><span>第 <b id="round">1 / 2</b> 轮</span><span>跳跃 <b id="score">0 / 20</b></span></div>
+          <svg class="meadow" viewBox="0 0 360 94" aria-hidden="true">
+            <path d="M0 83Q55 67 145 80T360 75V94H0Z" fill="#dbe9c1"/>
+            <g stroke="#86a471" stroke-width="2" fill="none" stroke-linecap="round"><path d="M44 83l-4-7m5 7 3-10m261 9 2-9m0 8 6-5M91 85l2-6m1 6 5-4"/></g>
+            <g stroke="#865135" stroke-width="1.2" fill="#e1ae76" stroke-linejoin="round"><path d="M155 66h50v6h-50zM155 77h50v5h-50z"/><path d="M160 85V61l4-4 4 4v24Zm32 0V61l4-4 4 4v24Z"/></g>
+            <ellipse id="shadow" cy="84" cx="70" rx="20" ry="3" fill="#41543b" opacity=".22"/>
+            <g id="runner" transform="translate(70 84)">
+              <g stroke="#332d47" stroke-width="3.5" stroke-linecap="round">
+                <path id="rear" d="M-13-15v12m7-12v12"/><path id="front" d="M6-15v12m7-12v12"/>
+              </g>
+              <g stroke="#332d47" stroke-width="1.6" stroke-linejoin="round">
+                <circle cx="-19" cy="-19" r="4" fill="white"/>
+                <path fill="#fffdf7" d="M-17-23q-1-8 7-8 4-8 12-3 9-4 12 4 10 2 6 11 2 8-7 9-4 6-11 2-6 5-11 0-9 2-9-6-5-5 1-9Z"/>
+                <g id="face" fill="#ffe4cf"><path d="M12-28q8-11 15 0l3 7q-1 7-10 5-8-3-8-12Z"/><path d="M15-29q-11-3-9 4 2 4 9-1Z"/></g>
+                <path fill="#fffdf7" d="M12-30q-3-5 3-6 4-6 8 0 6 0 4 6-3 3-6 0-4 4-9 0Z"/>
+              </g>
+              <circle id="eye" cx="23" cy="-25" r="1.8" fill="#332d47"/><circle cx="29" cy="-21" r="1.6" fill="#d88386"/>
+            </g>
+          </svg>
+        </div>
+        <div class="timer" hidden>
+          <div class="clock"><span>剩余时间</span><b role="timer" id="clock">01:00</b></div>
+          <div class="track"><progress value="0" max="1" aria-label="数羊进度"></progress><span id="notice" role="status"></span></div>
+          <button type="button" class="pill" id="play">开始数羊</button>
+          <button type="button" id="restart">重新计时</button>
+        </div>
+      </form>
+    </div>
+  </section>
+  <section class="wrap duo faq" id="pytania">
+    <div>
+      <div class="kicker">邻居们的提问</div>
+      <h2>第七朵<em>云呢？</em></h2>
+      <details open><summary>怎么分辨蛋白糖和小点？</summary>
+        <p>左边粉鼻子的是蛋白糖，右边黑脸的是小点。如果你还看到了第三只，瞧瞧它是不是正随风飘走。</p></details>
+      <details><summary>小羊真的住在阳台上吗？</summary>
+        <p>蛋白糖和小点是故事里虚构的邻居。图片、短片和声音均由 Higgsfield 生成。没有小羊真的坐电梯上十二楼。</p></details>
+      <details><summary>怎么听到小羊的叫声？</summary>
+        <p>点击页面上方的“听一听”就能播放有声短片。上下滚动页面时，画面会静音倒放或正放。开启减少动态效果后，短片只会在你点击时播放。</p></details>
+      <details><summary>什么时候算跳完一次？</summary>
+        <p>每次落地算一次。暂停后可以从原处继续。开启减少动态效果后，数字照常更新，小羊不再移动。结束时会显示提示，不会响铃。</p></details>
+    </div>
+    <figure><img src="../assets/plotek.jpg" alt="阳台的桌上摆着两只羊毛毡小羊和一道木栅栏，旁边是薰衣草。" width="720" height="954" loading="lazy"></figure>
+  </section>
+  <section id="kontakt">
+    <div class="wrap duo">
+      <div><div class="kicker">联系我们</div>
+        <h2>给十二楼的<br><em>来信。</em></h2>
+        <p>今天的云像什么？写信告诉网站作者吧。小点说她已经看到了一只腊肠犬和半棵花椰菜。</p>
+        <a class="link" href="mailto:tomasz.jader@gmail.com">tomasz.jader@gmail.com <svg class="up"><use href="#arrow"/></svg></a>
+      </div>
+      <form id="letter" hidden>
+        <label for="name">姓名</label><input id="name" autocomplete="given-name" required maxlength="60" placeholder="怎么称呼你？">
+        <label for="message">留言</label><textarea id="message" rows="4" required maxlength="1000" placeholder="亲爱的蛋白糖和小点……"></textarea>
+        <div class="actions"><button type="submit" class="pill">打开邮箱 <svg class="up"><use href="#arrow"/></svg></button>
+        <button id="copy" type="button">复制留言</button></div>
+        <small role="status">请在邮件应用中确认内容并自行发送。</small>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <a class="brand" href="#start"><img src="../sheep.svg" alt="" width="44" height="40">Balcony<span>Sheep</span></a>
+  <a href="#start">回到顶部 ↑</a>
+  <div class="balconies" role="navigation" aria-labelledby="balconies-title">
+    <strong class="balconies-title" id="balconies-title">其他阳台</strong>
+    <div class="balconies-list">
+      <a href="https://tomaszjader.github.io/balcony-farm/zh/" hreflang="zh-Hans">BalconyFarm <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-cow/zh/" hreflang="zh-Hans">BalconyCow <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-pig/zh/" hreflang="zh-Hans">BalconyPig <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-cat/zh/" hreflang="zh-Hans">BalconyCat <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-capybara/zh/" hreflang="zh-Hans">BalconyCapybara <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-rat/zh/" hreflang="zh-Hans">BalconyRat <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-dog/zh/" hreflang="zh-Hans">BalconyDog <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-alpaca/zh/" hreflang="zh-Hans">BalconyAlpaca <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-beaver/zh/" hreflang="zh-Hans">BalconyBeaver <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-panda/zh/" hreflang="zh-Hans">BalconyPanda <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
+
+
+
+

@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BalconySheep — Lambs on the Balcony</title>
+  <meta name="description" content="Meringue and Dot count clouds on the twelfth floor. Scroll through the film, listen to the lambs and count their jumps over a little fence.">
+  <meta name="theme-color" content="#fffdf7">
+  <link rel="canonical" href="https://tomaszjader.github.io/balcony-sheep/en/">
+  <link rel="alternate" hreflang="pl" href="https://tomaszjader.github.io/balcony-sheep/">
+  <link rel="alternate" hreflang="en" href="https://tomaszjader.github.io/balcony-sheep/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tomaszjader.github.io/balcony-sheep/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://tomaszjader.github.io/balcony-sheep/">
+  <meta property="og:url" content="https://tomaszjader.github.io/balcony-sheep/en/">
+  <meta property="og:title" content="BalconySheep — Lambs on the Balcony">
+  <meta property="og:description" content="Two lambs, one little fence and a cloud that won’t wait its turn.">
+  <meta property="og:image" content="https://tomaszjader.github.io/balcony-sheep/assets/balkon.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../sheep.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css?v=1">
+  <script defer src="../app.js?v=1"></script>
+</head>
+<body id="start">
+<a class="skip" href="#owieczki">Skip to content</a>
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="sound" viewBox="0 0 24 24"><path d="M3 10v4m4-8v12m5-15v18m5-15v12m4-8v4"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><path d="M2 17h20M6 21h12M6 17a6 6 0 0 1 12 0M12 3v4M3 7l3 3m15-3-3 3M1 13l2 1m20-1-2 1"/></symbol>
+</svg>
+<header>
+  <div class="bar">
+    <a class="brand" href="#start"><img src="../sheep.svg" width="48" height="42" alt="">Balcony<span>Sheep</span></a>
+    <nav id="nav" aria-label="Main menu">
+      <a href="#owieczki">Meet the pair</a>
+      <a href="#kalkulator">Count sheep</a>
+      <a href="#pytania">FAQ</a>
+      <a class="mobile-contact" href="#kontakt">Contact</a>
+    </nav>
+    <a href="#kontakt" class="pill top">Contact <svg class="up"><use href="#arrow"/></svg></a>
+    <details class="language">
+      <summary aria-label="Choose language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>EN<i></i></summary>
+      <div>
+        <a href="../" lang="pl" hreflang="pl">Polski</a>
+        <a href="../en/" lang="en" hreflang="en" aria-current="page">English</a>
+        <a href="../zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      </div>
+    </details>
+    <button class="toggle" hidden aria-controls="nav" aria-expanded="false" aria-label="Menu"><i></i><i></i></button>
+  </div>
+</header>
+<main>
+  <section class="reel" aria-label="Meringue and Dot on the balcony">
+    <div class="stage">
+      <div class="scene">
+        <img src="../assets/balkon.jpg" alt="Two woolly lambs stand beside the lavender on a balcony. Meringue has a white face and Dot has a black one." fetchpriority="high" width="1920" height="1084">
+        <video playsinline preload="none" muted aria-hidden="true"></video>
+      </div>
+      <div class="intro">
+        <div class="kicker"><svg><use href="#sun"/></svg> Morning on the twelfth floor</div>
+        <h1>Lambs on <br><em>the balcony.</em></h1>
+        <p>Meringue counts clouds.<br>Dot checks them for ears.</p>
+        <div class="actions">
+          <a class="pill" href="#owieczki">Meet the pair <svg class="down"><use href="#arrow"/></svg></a>
+          <button id="listen" hidden><span><svg><use href="#sound"/></svg></span><b>Listen</b></button>
+        </div>
+        <span id="sound-status" role="status"></span>
+      </div>
+      <div class="strip" hidden>
+        <a href="#owieczki" class="scroll"><svg class="down"><use href="#arrow"/></svg>Scroll to bring the scene to life</a>
+        <div class="meter" aria-hidden="true"><span id="time">0:00</span><i></i>0:05</div>
+      </div>
+    </div>
+  </section>
+  <section id="owieczki" class="wrap duo">
+    <figure>
+      <img src="../assets/duet.jpg" alt="White-faced Meringue and black-faced Dot touch noses above the rooftops." width="800" height="1060" loading="lazy">
+      <figcaption>Meringue &amp; Dot</figcaption>
+    </figure>
+    <div>
+      <div class="kicker">Around the neighbourhood</div>
+      <h2>Who’s counting<br><em>whom?</em></h2>
+      <p>Up on the twelfth floor, clouds drift just above the lavender pot. Meringue counted seven this morning. Dot counted only six. One of them had ears.</p>
+      <p>“That’s your reflection in the window,” said Meringue. The reflection yawned. So did Dot. Now the two lambs count each other before every nap.</p>
+      <a class="link" href="#kalkulator">Count the jumps <svg class="down"><use href="#arrow"/></svg></a>
+    </div>
+  </section>
+  <section id="kalkulator" class="counting">
+    <div class="wrap">
+      <div class="kicker">Sheep counter and timer</div>
+      <h2>First Meringue, <em>then Dot.</em></h2>
+      <p>Choose the jumps per round, the pace and the number of rounds. Press start to watch Meringue and Dot take turns jumping the fence.</p>
+      <form class="calc">
+        <div class="controls">
+          <label for="count">Jumps per round <output for="count">10</output></label>
+          <input type="range" id="count" min="1" max="30" value="10">
+          <label for="seconds">Time per jump <output for="seconds">3 sec</output></label>
+          <input type="range" id="seconds" min="1" max="8" value="3">
+          <label for="rounds">Rounds <output for="rounds">2</output></label>
+          <input type="range" id="rounds" min="1" max="10" value="2">
+          <small>Changing a setting resets the count and timer.</small>
+          <button type="reset">Reset</button>
+        </div>
+        <div class="result" aria-live="polite" aria-atomic="true">
+          <h3>Total time</h3>
+          <strong id="total">1 min</strong>
+          <div class="split">Total jumps <b id="jumps">20</b></div>
+          <div class="split">Time per round <b id="lap">30 sec</b></div>
+        </div>
+        <div class="field" hidden>
+          <div class="score"><span>Round <b id="round">1 / 2</b> </span><span>Jumps <b id="score">0 / 20</b></span></div>
+          <svg class="meadow" viewBox="0 0 360 94" aria-hidden="true">
+            <path d="M0 83Q55 67 145 80T360 75V94H0Z" fill="#dbe9c1"/>
+            <g stroke="#86a471" stroke-width="2" fill="none" stroke-linecap="round"><path d="M44 83l-4-7m5 7 3-10m261 9 2-9m0 8 6-5M91 85l2-6m1 6 5-4"/></g>
+            <g stroke="#865135" stroke-width="1.2" fill="#e1ae76" stroke-linejoin="round"><path d="M155 66h50v6h-50zM155 77h50v5h-50z"/><path d="M160 85V61l4-4 4 4v24Zm32 0V61l4-4 4 4v24Z"/></g>
+            <ellipse id="shadow" cy="84" cx="70" rx="20" ry="3" fill="#41543b" opacity=".22"/>
+            <g id="runner" transform="translate(70 84)">
+              <g stroke="#332d47" stroke-width="3.5" stroke-linecap="round">
+                <path id="rear" d="M-13-15v12m7-12v12"/><path id="front" d="M6-15v12m7-12v12"/>
+              </g>
+              <g stroke="#332d47" stroke-width="1.6" stroke-linejoin="round">
+                <circle cx="-19" cy="-19" r="4" fill="white"/>
+                <path fill="#fffdf7" d="M-17-23q-1-8 7-8 4-8 12-3 9-4 12 4 10 2 6 11 2 8-7 9-4 6-11 2-6 5-11 0-9 2-9-6-5-5 1-9Z"/>
+                <g id="face" fill="#ffe4cf"><path d="M12-28q8-11 15 0l3 7q-1 7-10 5-8-3-8-12Z"/><path d="M15-29q-11-3-9 4 2 4 9-1Z"/></g>
+                <path fill="#fffdf7" d="M12-30q-3-5 3-6 4-6 8 0 6 0 4 6-3 3-6 0-4 4-9 0Z"/>
+              </g>
+              <circle id="eye" cx="23" cy="-25" r="1.8" fill="#332d47"/><circle cx="29" cy="-21" r="1.6" fill="#d88386"/>
+            </g>
+          </svg>
+        </div>
+        <div class="timer" hidden>
+          <div class="clock"><span>Time left</span><b role="timer" id="clock">01:00</b></div>
+          <div class="track"><progress value="0" max="1" aria-label="Sheep counting progress"></progress><span id="notice" role="status"></span></div>
+          <button type="button" class="pill" id="play">Start counting</button>
+          <button type="button" id="restart">Reset timer</button>
+        </div>
+      </form>
+    </div>
+  </section>
+  <section class="wrap duo faq" id="pytania">
+    <div>
+      <div class="kicker">Questions from the neighbours</div>
+      <h2>That seventh <em>cloud?</em></h2>
+      <details open><summary>How do I tell the lambs apart?</summary>
+        <p>Meringue is on the left with a pink nose. Dot is on the right with a black face. If you spot a third lamb, check whether it’s drifting with the breeze.</p></details>
+      <details><summary>Do the lambs really live on a balcony?</summary>
+        <p>Meringue and Dot are fictional neighbours. The images, film and sound were created with Higgsfield. No lamb had to take the lift to the twelfth floor.</p></details>
+      <details><summary>How can I hear the lambs?</summary>
+        <p>Choose “Listen” at the top to play the film with sound. Scrolling moves the film forwards or backwards in silence. With reduced motion on, the film only plays when you start it.</p></details>
+      <details><summary>When does a jump count?</summary>
+        <p>Each landing counts as one jump. Pause and resume right where you left off. With reduced motion on, the numbers change without the animation. A message marks the end, with no alarm.</p></details>
+    </div>
+    <figure><img src="../assets/plotek.jpg" alt="Two little felt lambs and a tiny wooden fence on a balcony table beside the lavender." width="720" height="954" loading="lazy"></figure>
+  </section>
+  <section id="kontakt">
+    <div class="wrap duo">
+      <div><div class="kicker">Contact</div>
+        <h2>Post for the<br><em>twelfth floor.</em></h2>
+        <p>What does the cloud outside look like today? Write to the creator of this page. Dot has already spotted a dachshund and half a cauliflower.</p>
+        <a class="link" href="mailto:tomasz.jader@gmail.com">tomasz.jader@gmail.com <svg class="up"><use href="#arrow"/></svg></a>
+      </div>
+      <form id="letter" hidden>
+        <label for="name">Name</label><input id="name" autocomplete="given-name" required maxlength="60" placeholder="What’s your name?">
+        <label for="message">Message</label><textarea id="message" rows="4" required maxlength="1000" placeholder="Dear Meringue and Dot…"></textarea>
+        <div class="actions"><button type="submit" class="pill">Open email app <svg class="up"><use href="#arrow"/></svg></button>
+        <button id="copy" type="button">Copy message</button></div>
+        <small role="status">You’ll review and send the message in your email app.</small>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <a class="brand" href="#start"><img src="../sheep.svg" alt="" width="44" height="40">Balcony<span>Sheep</span></a>
+  <a href="#start">Back to top ↑</a>
+  <div class="balconies" role="navigation" aria-labelledby="balconies-title">
+    <strong class="balconies-title" id="balconies-title">Other balconies</strong>
+    <div class="balconies-list">
+      <a href="https://tomaszjader.github.io/balcony-farm/en/" hreflang="en">BalconyFarm <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-cow/en/" hreflang="en">BalconyCow <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-pig/en/" hreflang="en">BalconyPig <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-cat/en/" hreflang="en">BalconyCat <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-capybara/en/" hreflang="en">BalconyCapybara <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-rat/en/" hreflang="en">BalconyRat <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-dog/en/" hreflang="en">BalconyDog <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-alpaca/en/" hreflang="en">BalconyAlpaca <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-beaver/en/" hreflang="en">BalconyBeaver <span aria-hidden="true">↗</span></a>
+      <a href="https://tomaszjader.github.io/balcony-panda/en/" hreflang="en">BalconyPanda <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
+
+
+
+
